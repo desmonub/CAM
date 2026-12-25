@@ -4,9 +4,9 @@
 #include <TimeLib.h>
 #include <SPI.h> 
 
-#define FIREBASE_HOST "caminfo-884b1-default-rtdb.firebaseio.com"
-#define WIFI_SSID "desmoph"
-#define WIFI_PASSWORD "desmo@16"
+#define FIREBASE_HOST "your-project.firebaseio.com"
+#define WIFI_SSID "your_wifi_name"
+#define WIFI_PASSWORD "your_wifi_password"
 
 #define DHTPIN 2                                            // Digital pin connected to DHT11
 #define DHTTYPE DHT11                                        // Initialize dht type as DHT 11
